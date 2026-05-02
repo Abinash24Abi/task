@@ -1,16 +1,58 @@
-# React + Vite
+# 🌿 Virtual AI Assistant with Live Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-4.0-purple.svg)](https://vitejs.dev/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple.svg)](https://getbootstrap.com/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Currently, two official plugins are available:
+An intelligent Virtual AI Assistant featuring a conversational chatbot and real-time data dashboard. Built with React, Vite, and Bootstrap, using only free public APIs with no API keys required.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📋 Project Overview
 
-## React Compiler
+This project was developed for **Plant Green Inertia Private Limited** as part of the first-round selection process. It demonstrates creativity, problem-solving ability, and understanding of AI-based tools through two main features:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **🤖 AI ChatBot** - Context-aware conversational assistant
+2. **📊 Live Dashboard** - Real-time weather and cryptocurrency data
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🤖 AI ChatBot
+- 💬 Smart contextual responses based on user input
+- 😄 Random joke generation from JokeAPI
+- 📖 Inspirational quotes from Quotable.io
+- 🌱 Sustainability tips and eco-friendly advice
+- 🎯 Quick suggestion buttons for common queries
+- ⌨️ Typing indicator animation
+- 🕒 Chat history with timestamps
+- 🗑️ Clear chat functionality
+- ⏎ Enter key support for sending messages
+
+### 📊 Live Dashboard
+- 🌤️ Real-time weather for any city worldwide
+- 💰 Live cryptocurrency prices (Top 5 coins)
+- 📈 24-hour price change indicators (green/red)
+- 🔍 City search with instant weather updates
+- 📱 Responsive grid layout
+- ✨ Smooth hover effects and animations
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|----------|-------------|
+| **Frontend Framework** | Vite |
+| **Styling** | Bootstrap 5, Custom CSS |
+| **HTTP Client** | Axios |
+| **Icons** | React Icons |
+| **Language** | JavaScript (ES6+) |
+
+## 🔌 Free APIs Used (No API Keys Required)
+
+| API | Endpoint | Purpose | Rate Limit |
+|-----|----------|---------|------------|
+| **JokeAPI** | v2.jokeapi.dev | Random jokes | Unlimited |
+| **Quotable.io** | api.quotable.io | Inspirational quotes | Unlimited |
+| **Advice Slip** | api.adviceslip.com | Random advice | Unlimited |
+| **Open-Meteo** | open-meteo.com | Weather data | 10,000/day |
+| **CoinGecko** | api.coingecko.com | Crypto prices | 50/minute |
+
+
